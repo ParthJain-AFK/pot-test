@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio</title>
+  
+  <!-- FontAwesome Icons for modern developer tools & branding -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky Header Navigation -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-text">Portfolio</span><span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="resume.pdf" download class="btn-resume">
+        <i class="fas fa-file-download"></i> Resume
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="container">
+    <section id="hero" class="hero-section">
+      <!-- Loaded dynamically via renderer.js -->
+      <div id="hero-container" style="display: contents;"></div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <!-- Loaded dynamically via renderer.js -->
+      <div id="about-container"></div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="section-header">
+        <span class="section-tag">Abilities</span>
+        <h2 class="section-title">My Skills</h2>
+      </div>
+      <!-- Loaded dynamically via renderer.js -->
+      <div id="skills-container" class="skills-grid"></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="section-header">
+        <span class="section-tag">Showcase</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <!-- Loaded dynamically via renderer.js -->
+      <div id="projects-container" class="projects-grid"></div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <div class="section-header">
+        <span class="section-tag">Journey</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      <!-- Loaded dynamically via renderer.js -->
+      <div id="experience-container"></div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section id="education-certifications">
+      <div class="section-header">
+        <span class="section-tag">Learning</span>
+        <h2 class="section-title">Education & Certifications</h2>
+      </div>
+      <div class="edu-cert-grid">
+        <div class="edu-card card">
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 1.5rem;">
+            <i class="fas fa-graduation-cap" style="color: var(--accent-cyan); margin-right: 0.5rem;"></i> Education
+          </h3>
+          <!-- Loaded dynamically via renderer.js -->
+          <div id="education-container" style="display: flex; flex-direction: column; gap: 1.5rem;"></div>
+        </div>
+        
+        <div class="edu-card card">
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 1.5rem;">
+            <i class="fas fa-certificate" style="color: var(--accent-cyan); margin-right: 0.5rem;"></i> Certifications
+          </h3>
+          <!-- Loaded dynamically via renderer.js -->
+          <div id="certs-container" class="certs-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technologies, Interests & Languages Tags Section -->
+    <section id="additional-info">
+      <div class="section-header">
+        <span class="section-tag">Details</span>
+        <h2 class="section-title">Technologies & General Info</h2>
+      </div>
+      
+      <div class="tags-section-wrapper">
+        <div class="card tags-box">
+          <h3><i class="fas fa-microchip"></i> Technologies</h3>
+          <!-- Loaded dynamically via renderer.js -->
+          <div id="tech-tags-container" class="tags-container"></div>
+        </div>
+        
+        <div class="card tags-box">
+          <h3><i class="fas fa-heart"></i> Interests</h3>
+          <!-- Loaded dynamically via renderer.js -->
+          <div id="interest-tags-container" class="tags-container" style="margin-bottom: 1.5rem;"></div>
+          
+          <h3 style="margin-top: 1.5rem;"><i class="fas fa-language"></i> Languages</h3>
+          <!-- Loaded dynamically via renderer.js -->
+          <div id="lang-tags-container" class="tags-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Social Links Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <!-- Loaded dynamically via renderer.js -->
+      <div id="contact-section-inner"></div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026. Made with ❤️ & dynamic code.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Data & Rendering Logic -->
+  <script src="portfolio-data.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
